@@ -1,11 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it using the metadata below."
 type: software
-title: "Dimensional-reduction-Autoencoder"
-abstract: "Jupyter notebooks accompanying the paper 'Automated discovery of dimensional reductions in coupled oscillators'." 
+title: "Codes_Autoencoders_Mobius"
+abstract: "Jupyter notebooks accompanying the paper 'Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data'." 
 authors:
   - family-names: "Sisodia"
     given-names: "Dishant"
+  - family-names: "Lai"
+    given-names: "Ying-Cheng"
   - family-names: "Jalan"
     given-names: "Sarika"
 version: "1.0.0"
