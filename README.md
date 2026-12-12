@@ -1,6 +1,6 @@
-# Automated discovery of dimensional reductions in coupled oscillators
- 
-This code supplements the research article **"Automated discovery of dimensional reductions in coupled oscillators"** (Link to be inserted later).
+# Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data
+
+This code supplements the research article **"Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data"** (Link to be inserted later).
  
 ## Overview
 We train autoencoders on trajectories of coupled-oscillator systems and show that it recovers both the intrinsic low dimensionality and the underlying group structure given by the Watanabe–Strogatz framework. 
