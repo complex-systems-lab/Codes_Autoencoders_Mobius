@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it using the metadata below."
 type: software
-title: "Codes_Autoencoders_Mobius"
+title: "Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data"
 abstract: "Jupyter notebooks accompanying the paper 'Machine learning recovers the Watanabe-Strogatz reduction and its M\"obius group structure from oscillator data'." 
 authors:
   - family-names: "Sisodia"
